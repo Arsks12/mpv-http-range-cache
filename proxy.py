@@ -30,8 +30,8 @@ HEAD_HASH_BYTES = 65536
 DISCONNECT_ERRORS = (BrokenPipeError, ConnectionResetError, ConnectionAbortedError, OSError, aiohttp.ClientConnectionError)
 
 # Hardcoded upstream proxy configuration
-USE_PROXY = True
-PROXY_URL = "http://okbro:okbro@159.195.111.157:59991"
+USE_PROXY = False
+PROXY_URL = ""
 
 HOP_BY_HOP_HEADERS = {
     "connection", "keep-alive", "proxy-authenticate", "proxy-authorization",
